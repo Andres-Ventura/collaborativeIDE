@@ -1,16 +1,17 @@
-import React from 'react';
-import Editor from '@monaco-editor/react'
+'use client'
+
+import { Editor } from '@monaco-editor/react';
 
 export default function CodeEditor() {
-    return (
-        <div style={{width: '100%'}}>
-            <div style={{ width: '100%' }}>
-                <Editor
-                    height="100%"
-                    defaultLanguage="Javascript"
-                    defaultValue='// Code here' 
-                />
-            </div>
-        </div>
-    )
+  return (
+    <div className="w-full max-w-6xl h-[100vh]">
+      <Editor
+        height="100%"
+        width="100%"
+        defaultLanguage='javascript'
+        defaultValue='// Some Code here'
+        theme='vs-dark'
+      />
+    </div>
+  )
 }
