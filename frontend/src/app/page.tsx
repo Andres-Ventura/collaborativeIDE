@@ -1,12 +1,12 @@
 "use client"
 
 import CodeEditor from "@/components/Editor/CodeEditor";
-import FileExplorer from "@/components/FileExplorer/FileExplorer";
+import AppFileExplorerSection from "@/components/FileExplorer/FileExplorer";
 
 export default function Home() {
   return (
     <div className="flex h-screen">
-      <FileExplorer/>
+      <AppFileExplorerSection/>
       <div className="flex-1">
         <CodeEditor />
       </div>

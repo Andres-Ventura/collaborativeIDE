@@ -2,7 +2,7 @@ import { TreeNode } from "./types";
 
 const sampleTreeData: TreeNode = {
     id: 'root',
-    name: 'workspace',
+    name: 'collaborateAI',
     type: 'directory',
     children: [
         {
@@ -12,14 +12,14 @@ const sampleTreeData: TreeNode = {
             children: [
                 {
                     id: 'index',
-                    name: 'index',
+                    name: 'index.tsx',
                     type: 'file',
                     language: 'typescript',
                     changeMade: true
                 },
                 {
                     id: 'style',
-                    name: 'style',
+                    name: 'style.css',
                     type: 'file',
                     language: 'css',
                     changeMade: false
@@ -33,14 +33,14 @@ const sampleTreeData: TreeNode = {
             children: [
                 {
                     id: 'routes',
-                    name: 'routes',
+                    name: 'routes.py',
                     type: 'file',
                     language: 'python',
                     changeMade: true
                 },
                 {
                     id: 'user',
-                    name: 'user',
+                    name: 'user.py',
                     type: 'file',
                     language: 'python',
                     changeMade: false
