@@ -6,7 +6,7 @@ import FileExplorer from "@/components/FileExplorer/FileExplorer";
 export default function Home() {
   return (
     <div className="flex h-screen">
-      <FileExplorer />
+      <FileExplorer/>
       <div className="flex-1">
         <CodeEditor />
       </div>
